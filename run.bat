@@ -1,6 +1,4 @@
-E
+e:
 cd E:\Opencart\OpenCartUsingStringGenerator
 
-mvn clean
-
-mvn test
+mvn clean install
