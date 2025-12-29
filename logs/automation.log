@@ -5,3 +5,39 @@
 16:19:28.936 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
 16:19:53.369 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
 16:19:55.014 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+17:04:52.594 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:05:07.135 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:09:43.858 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:10:01.193 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:13:38.015 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:13:53.207 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:15:22.323 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:15:22.566 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
+17:15:24.037 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
+17:15:24.063 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
+17:15:25.563 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
+17:15:35.584 [main] ERROR com.testcases.AccountRegistrationTest - trst failed
+17:15:49.413 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:15:51.291 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+17:18:04.428 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:18:04.686 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
+17:18:05.801 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
+17:18:05.806 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
+17:18:07.716 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
+17:18:14.102 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:18:15.964 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+17:18:58.319 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:18:58.524 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
+17:18:59.913 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
+17:18:59.917 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
+17:19:01.766 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
+17:19:08.246 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:19:10.138 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+17:25:28.044 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:25:46.982 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:27:37.624 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:27:54.486 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:28:04.585 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+17:28:50.452 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+17:29:07.617 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+17:29:17.684 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
