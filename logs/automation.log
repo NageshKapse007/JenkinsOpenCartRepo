@@ -1,54 +1,7 @@
-12:17:35.963 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:17:36.237 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:17:57.733 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:17:57.736 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:18:12.410 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:18:14.470 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:19:28.374 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:19:28.637 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:19:29.245 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:19:29.249 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:19:31.584 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:19:35.862 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:19:37.663 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:31:28.026 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:31:28.218 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:31:29.063 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:31:29.066 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:31:31.122 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:31:36.146 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:31:38.070 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:35:52.860 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:35:53.093 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:35:56.048 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:35:56.050 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:35:58.836 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:36:09.273 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:37:17.231 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:37:17.413 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:37:18.775 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:37:18.777 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:37:20.670 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:37:28.713 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:37:30.579 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:47:43.092 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:47:43.353 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:47:44.183 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:47:44.187 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:47:45.839 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:47:50.735 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:47:52.637 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:53:30.199 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:53:30.413 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:53:49.573 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:53:49.582 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:53:59.253 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:54:19.687 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:54:23.286 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
-12:55:36.101 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
-12:55:36.330 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
-12:55:37.405 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
-12:55:37.410 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
-12:55:40.535 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
-12:55:48.144 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
-12:55:52.280 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
+16:19:25.615 [main] INFO  com.testcases.AccountRegistrationTest - -----Starting test case-----
+16:19:25.929 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my account link
+16:19:26.639 [main] INFO  com.testcases.AccountRegistrationTest - clicked on my register link
+16:19:26.643 [main] INFO  com.testcases.AccountRegistrationTest - providing customer details
+16:19:28.936 [main] INFO  com.testcases.AccountRegistrationTest - validating expected message
+16:19:53.369 [main] INFO  com.testcases.LoginTest - ***** starting Login test case*******
+16:19:55.014 [main] INFO  com.testcases.LoginTest - ***** finish Login test case*******
